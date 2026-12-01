@@ -17,7 +17,7 @@ I turn business and financial data into clear insights and decisions.
 
 ## 📫 Connect with me
 - LinkedIn: [Precious Adetu](https://www.linkedin.com/in/adetu-precious-80801a307)
-- Email:adetuprecious2020@gmail.com
+- Email: adetuprecious2020@gmail.com
 
 <!--
 **Preshmenny/Preshmenny** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
